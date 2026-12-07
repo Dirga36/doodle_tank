@@ -3,7 +3,6 @@
 [ext_resource type="Script" uid="uid://bxqks3gvk11h0" path="res://scenes/menus/armory_menu/armory_menu.gd" id="1_kjroa"]
 [ext_resource type="Script" uid="uid://ybhtd41v7od1" path="res://scenes/menus/armory_menu/total_bolts.gd" id="2_kjroa"]
 [ext_resource type="Resource" uid="uid://dwptdnrpnjoi7" path="res://resources/player_stats.tres" id="2_wtrf8"]
-[ext_resource type="Texture2D" uid="uid://cyxaprwk54dd" path="res://scenes/menus/armory_menu/tank-background.png" id="3_jcmvg"]
 [ext_resource type="PackedScene" uid="uid://b1hnrly8yf0dl" path="res://scenes/menus/armory_menu/upgrade_row.tscn" id="3_krp6m"]
 [ext_resource type="Texture2D" uid="uid://cvnag17jnii6c" path="res://scenes/menus/armory_menu/tank.png" id="4_n17be"]
 [ext_resource type="Texture2D" uid="uid://kchtqqjqivg1" path="res://assets/ui_icons/bolts.png" id="5_g04py"]
@@ -44,12 +43,6 @@ alignment = 1
 [node name="CenterContainer" type="CenterContainer" parent="MarginContainer2/HBoxContainer" unique_id=951198658]
 layout_mode = 2
 size_flags_horizontal = 3
-
-[node name="TextureRect" type="TextureRect" parent="MarginContainer2/HBoxContainer/CenterContainer" unique_id=308877665]
-visible = false
-custom_minimum_size = Vector2(500, 430)
-layout_mode = 2
-texture = ExtResource("3_jcmvg")
 
 [node name="TankSprite" type="TextureRect" parent="MarginContainer2/HBoxContainer/CenterContainer" unique_id=1483148127]
 layout_mode = 2
@@ -147,6 +140,9 @@ layout_mode = 2
 texture = ExtResource("9_ekd4k")
 expand_mode = 5
 stretch_mode = 5
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer2/HBoxContainer/VBoxContainer" unique_id=1170575859]
+layout_mode = 2
 
 [editable path="MarginContainer2/HBoxContainer/VBoxContainer/StatsList/UpgradeRow_Damage"]
 [editable path="MarginContainer2/HBoxContainer/VBoxContainer/StatsList/UpgradeRow_Health"]
