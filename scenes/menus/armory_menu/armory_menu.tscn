@@ -57,18 +57,48 @@ texture = ExtResource("4_n17be")
 
 [node name="Line2D" type="Line2D" parent="MarginContainer2/HBoxContainer/CenterContainer" unique_id=1576480570]
 position = Vector2(84, 63)
-points = PackedVector2Array(392, 128, 296, 64, 144, 64)
+points = PackedVector2Array(392, 128, 296, 128, 296, 64, 136, 64)
 width = 3.0
 
 [node name="Line2D2" type="Line2D" parent="MarginContainer2/HBoxContainer/CenterContainer" unique_id=808220213]
 position = Vector2(84, 63)
-points = PackedVector2Array(400, 304, 296, 384, 216, 384)
+points = PackedVector2Array(400, 304, 296, 304, 296, 384, 208, 384)
 width = 3.0
 
 [node name="Line2D3" type="Line2D" parent="MarginContainer2/HBoxContainer/CenterContainer" unique_id=1686212175]
 position = Vector2(84, 63)
-points = PackedVector2Array(392, 216, 296, 256, 216, 256)
+points = PackedVector2Array(392, 216, 296, 216, 296, 256, 208, 256)
 width = 3.0
+
+[node name="Polygon2D" type="Polygon2D" parent="MarginContainer2/HBoxContainer/CenterContainer" unique_id=1432151273]
+position = Vector2(-96, -65)
+scale = Vector2(1.5, 1.5)
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(208, 120, 200, 128, 208, 136, 216, 128)
+
+[node name="Polygon2D2" type="Polygon2D" parent="MarginContainer2/HBoxContainer/CenterContainer" unique_id=2100384256]
+position = Vector2(8, -1)
+polygon = PackedVector2Array(208, 120, 200, 128, 208, 136, 216, 128)
+
+[node name="Polygon2D3" type="Polygon2D" parent="MarginContainer2/HBoxContainer/CenterContainer" unique_id=1422926464]
+position = Vector2(-28, 127)
+scale = Vector2(1.5, 1.5)
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(208, 120, 200, 128, 208, 136, 216, 128)
+
+[node name="Polygon2D4" type="Polygon2D" parent="MarginContainer2/HBoxContainer/CenterContainer" unique_id=257888938]
+position = Vector2(76, 191)
+polygon = PackedVector2Array(208, 120, 200, 128, 208, 136, 216, 128)
+
+[node name="Polygon2D5" type="Polygon2D" parent="MarginContainer2/HBoxContainer/CenterContainer" unique_id=794549888]
+position = Vector2(-25, 255)
+scale = Vector2(1.5, 1.5)
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(208, 120, 200, 128, 208, 136, 216, 128)
+
+[node name="Polygon2D6" type="Polygon2D" parent="MarginContainer2/HBoxContainer/CenterContainer" unique_id=21121146]
+position = Vector2(79, 319)
+polygon = PackedVector2Array(208, 120, 200, 128, 208, 136, 216, 128)
 
 [node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer2/HBoxContainer" unique_id=1994390289]
 layout_mode = 2
