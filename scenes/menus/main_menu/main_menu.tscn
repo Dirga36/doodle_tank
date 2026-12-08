@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://bh1tt3gn2qci3" path="res://scenes/menus/armory_menu/armory_menu_window.tscn" id="3_y0y4v"]
 [ext_resource type="PackedScene" uid="uid://cyqv2fs7pncmj" path="res://scenes/windows/main_menu_credits_window.tscn" id="4_m0ubd"]
 [ext_resource type="PackedScene" uid="uid://cwt4p3bufkke5" path="res://addons/maaacks_game_template/base/nodes/windows/confirmation_popup_window_panel.tscn" id="5_627ab"]
+[ext_resource type="PackedScene" path="res://scenes/menus/tank_select_menu/tank_select_menu_window.tscn" id="6_tankselect"]
 [ext_resource type="Texture2D" uid="uid://ckxo7ygpy5lse" path="res://scenes/menus/main_menu/backgound-videos/bg-video-1/00.png" id="6_tmjjh"]
 [ext_resource type="Texture2D" uid="uid://cgne2pn1f5jb1" path="res://scenes/menus/main_menu/backgound-videos/bg-video-1/01.png" id="7_txk6k"]
 [ext_resource type="Texture2D" uid="uid://dexyhmb6jc26i" path="res://scenes/menus/main_menu/backgound-videos/bg-video-1/02.png" id="8_atw6a"]
@@ -849,6 +850,7 @@ stream_4 = ExtResource("112_ku5u4")
 [node name="MainMenu" unique_id=869232425 instance=ExtResource("1_ub2bi")]
 script = ExtResource("2_x31ro")
 armory_packed_scene = ExtResource("3_y0y4v")
+tank_select_packed_scene = ExtResource("6_tankselect")
 options_packed_scene = ExtResource("3_0jpat")
 credits_packed_scene = ExtResource("4_m0ubd")
 

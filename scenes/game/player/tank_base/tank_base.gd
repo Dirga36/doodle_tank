@@ -1,3 +1,4 @@
+class_name TankBase
 extends CharacterBody2D
 ## The player-controlled tank. Owns its health and movement managers.
 
