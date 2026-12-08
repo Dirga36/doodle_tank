@@ -14,7 +14,7 @@ config/name="Doodle Tank"
 config/description="Given a tank, expected to be last for 10 minutes. Careful of enemies that will prevents you. You can upgrade your tank's quality with bolts you have gained from playing."
 config/version="0.2-alpha"
 config/tags=PackedStringArray("rougelite", "topdown")
-run/main_scene="uid://cndarnil8a6ug"
+run/main_scene="res://scenes/opening/opening.tscn"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="uid://dntm7xvd0fpoh"
 
@@ -104,7 +104,7 @@ turn_right={
 
 [internationalization]
 
-locale/translations=PackedStringArray("res://addons/maaacks_game_template/base/translations/menus_translations.en.translation", "res://addons/maaacks_game_template/base/translations/menus_translations.fr.translation")
+locale/translations=PackedStringArray("res://addons/maaacks_game_template/base/translations/menus_translations.en.translation", "res://addons/maaacks_game_template/base/translations/menus_translations.fr.translation", "res://addons/maaacks_game_template/base/translations/menus_translations.zh_CN.translation", "res://addons/maaacks_game_template/base/translations/menus_translations.zh_TW.translation")
 
 [layer_names]
 

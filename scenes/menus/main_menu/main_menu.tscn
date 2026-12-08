@@ -911,6 +911,11 @@ layout_mode = 2
 theme_override_font_sizes/font_size = 20
 text = "Level Select"
 
+[node name="ArmoryButton" type="Button" parent="MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer" parent_id_path=PackedInt32Array(2017477786) index="3" unique_id=132886627]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Armory"
+
 [node name="OptionsButton" parent="MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer" parent_id_path=PackedInt32Array(2017477786) index="4" unique_id=1486236076]
 theme_override_font_sizes/font_size = 20
 
@@ -933,7 +938,6 @@ offset_left = -210.0
 offset_top = -100.0
 offset_right = 210.0
 offset_bottom = 100.0
-pauses_game = null
 title = "New Game"
 text = "Are you sure you want to start a new game?
 
@@ -946,4 +950,5 @@ bus = &"Music"
 
 [connection signal="animation_finished" from="BackgroundTextureRect/AnimatedSprite2D" to="BackgroundTextureRect/AnimatedSprite2D" method="_on_animation_finished"]
 [connection signal="pressed" from="MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer/ContinueGameButton" to="." method="_on_play_game_button_pressed"]
+[connection signal="pressed" from="MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer/ArmoryButton" to="." method="_on_armory_button_pressed"]
 [connection signal="confirmed" from="NewGameConfirmation" to="." method="_on_new_game_confirmation_confirmed"]

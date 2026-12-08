@@ -50,47 +50,50 @@ texture = ExtResource("4_n17be")
 
 [node name="Line2D" type="Line2D" parent="MarginContainer2/HBoxContainer/CenterContainer" unique_id=1576480570]
 position = Vector2(84, 63)
-points = PackedVector2Array(392, 128, 296, 128, 296, 64, 136, 64)
+points = PackedVector2Array(391, 127, 296, 127, 296, 64, 136, 64)
 width = 3.0
+default_color = Color(0.27450982, 0.28235295, 0.28627452, 1)
 
 [node name="Line2D2" type="Line2D" parent="MarginContainer2/HBoxContainer/CenterContainer" unique_id=808220213]
 position = Vector2(84, 63)
-points = PackedVector2Array(400, 304, 296, 304, 296, 384, 208, 384)
+points = PackedVector2Array(400, 304, 400, 412, 296, 412, 142, 412)
 width = 3.0
+default_color = Color(0.27450982, 0.28235295, 0.28627452, 1)
 
 [node name="Line2D3" type="Line2D" parent="MarginContainer2/HBoxContainer/CenterContainer" unique_id=1686212175]
 position = Vector2(84, 63)
-points = PackedVector2Array(392, 216, 296, 216, 296, 256, 208, 256)
+points = PackedVector2Array(392, 217, 296, 217, 296, 284, 203, 284)
 width = 3.0
+default_color = Color(0.27450982, 0.28235295, 0.28627452, 1)
 
 [node name="Polygon2D" type="Polygon2D" parent="MarginContainer2/HBoxContainer/CenterContainer" unique_id=1432151273]
-position = Vector2(-96, -65)
+position = Vector2(-95, -65)
 scale = Vector2(1.5, 1.5)
-color = Color(0, 0, 0, 1)
-polygon = PackedVector2Array(208, 120, 200, 128, 208, 136, 216, 128)
+color = Color(0.27450982, 0.28235295, 0.28627452, 1)
+polygon = PackedVector2Array(208, 120, 200, 128, 208, 136, 216, 128, 213.7318, 125.731804)
 
 [node name="Polygon2D2" type="Polygon2D" parent="MarginContainer2/HBoxContainer/CenterContainer" unique_id=2100384256]
-position = Vector2(8, -1)
+position = Vector2(9, -1)
 polygon = PackedVector2Array(208, 120, 200, 128, 208, 136, 216, 128)
 
 [node name="Polygon2D3" type="Polygon2D" parent="MarginContainer2/HBoxContainer/CenterContainer" unique_id=1422926464]
-position = Vector2(-28, 127)
+position = Vector2(-32, 155)
 scale = Vector2(1.5, 1.5)
-color = Color(0, 0, 0, 1)
+color = Color(0.27450982, 0.28235295, 0.28627452, 1)
 polygon = PackedVector2Array(208, 120, 200, 128, 208, 136, 216, 128)
 
 [node name="Polygon2D4" type="Polygon2D" parent="MarginContainer2/HBoxContainer/CenterContainer" unique_id=257888938]
-position = Vector2(76, 191)
+position = Vector2(72, 219)
 polygon = PackedVector2Array(208, 120, 200, 128, 208, 136, 216, 128)
 
 [node name="Polygon2D5" type="Polygon2D" parent="MarginContainer2/HBoxContainer/CenterContainer" unique_id=794549888]
-position = Vector2(-25, 255)
+position = Vector2(-94, 283)
 scale = Vector2(1.5, 1.5)
-color = Color(0, 0, 0, 1)
+color = Color(0.27450982, 0.28235295, 0.28627452, 1)
 polygon = PackedVector2Array(208, 120, 200, 128, 208, 136, 216, 128)
 
 [node name="Polygon2D6" type="Polygon2D" parent="MarginContainer2/HBoxContainer/CenterContainer" unique_id=21121146]
-position = Vector2(79, 319)
+position = Vector2(10, 347)
 polygon = PackedVector2Array(208, 120, 200, 128, 208, 136, 216, 128)
 
 [node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer2/HBoxContainer" unique_id=1994390289]
@@ -110,6 +113,7 @@ expand_mode = 2
 
 [node name="TotalBolts" type="Label" parent="MarginContainer2/HBoxContainer/VBoxContainer/HBoxContainer" unique_id=2029327692]
 layout_mode = 2
+theme_override_font_sizes/font_size = 32
 script = ExtResource("2_kjroa")
 
 [node name="StatsList" type="VBoxContainer" parent="MarginContainer2/HBoxContainer/VBoxContainer" unique_id=493829793]
@@ -140,9 +144,6 @@ layout_mode = 2
 texture = ExtResource("9_ekd4k")
 expand_mode = 5
 stretch_mode = 5
-
-[node name="TextureRect" type="TextureRect" parent="MarginContainer2/HBoxContainer/VBoxContainer" unique_id=1170575859]
-layout_mode = 2
 
 [editable path="MarginContainer2/HBoxContainer/VBoxContainer/StatsList/UpgradeRow_Damage"]
 [editable path="MarginContainer2/HBoxContainer/VBoxContainer/StatsList/UpgradeRow_Health"]

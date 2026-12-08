@@ -1,7 +1,8 @@
 extends MainMenu
 ## Main menu extension that adds options.
 
-@onready var play_game_button = %ContinueGameButton
+## The scene to open when a player clicks the 'Armory' button.
+@export var armory_packed_scene: PackedScene
 
 
 func _ready() -> void:
@@ -16,3 +17,23 @@ func load_game_scene() -> void:
 func _on_play_game_button_pressed() -> void:
 	GameState.play_game()
 	load_game_scene()
+
+
+func _on_armory_button_pressed() -> void:
+	_open_sub_menu(armory_packed_scene)
+
+
+func _open_sub_menu(menu: PackedScene) -> Node:
+	sub_menu = menu.instantiate()
+	add_child(sub_menu)
+	sub_menu.hidden.connect(_close_sub_menu, CONNECT_ONE_SHOT)
+	sub_menu_opened.emit()
+	return sub_menu
+
+
+func _close_sub_menu() -> void:
+	if sub_menu == null:
+		return
+	sub_menu.queue_free()
+	sub_menu = null
+	sub_menu_closed.emit()
