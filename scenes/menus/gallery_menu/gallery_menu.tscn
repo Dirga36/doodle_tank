@@ -1,0 +1,191 @@
+[gd_scene format=3 uid="uid://dcl3diujwqoaw"]
+
+[ext_resource type="Script" uid="uid://bqja87gtauogs" path="res://scenes/menus/gallery_menu/gallery_menu.gd" id="1_script"]
+[ext_resource type="PackedScene" uid="uid://dvmylku8hq5ve" path="res://scenes/menus/gallery_menu/gallery_card.tscn" id="2_card"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tab"]
+content_margin_left = 12.0
+content_margin_top = 8.0
+content_margin_right = 12.0
+content_margin_bottom = 8.0
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.25, 0.27, 0.29, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tab_pressed"]
+content_margin_left = 12.0
+content_margin_top = 8.0
+content_margin_right = 12.0
+content_margin_bottom = 8.0
+border_width_left = 2
+border_width_top = 2
+border_width_bottom = 2
+border_color = Color(0.25, 0.27, 0.29, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tab_hover"]
+content_margin_left = 12.0
+content_margin_top = 8.0
+content_margin_right = 12.0
+content_margin_bottom = 8.0
+bg_color = Color(0.73, 0.74, 0.74, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.25, 0.27, 0.29, 1)
+
+[sub_resource type="ButtonGroup" id="ButtonGroup_categories"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_board"]
+content_margin_left = 12.0
+content_margin_top = 12.0
+content_margin_right = 12.0
+content_margin_bottom = 12.0
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.25, 0.27, 0.29, 1)
+
+[node name="GalleryMenu" type="Control" unique_id=800503567]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="Background" type="ColorRect" parent="." unique_id=337047731]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.12, 0.13, 0.14, 1)
+
+[node name="OuterMargin" type="MarginContainer" parent="." unique_id=1731217966]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_top = 16.0
+offset_right = -16.0
+offset_bottom = -16.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 4
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_right = 4
+theme_override_constants/margin_bottom = 4
+
+[node name="Layout" type="HBoxContainer" parent="OuterMargin" unique_id=230695042]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="CategoryTabs" type="VBoxContainer" parent="OuterMargin/Layout" unique_id=611808769]
+custom_minimum_size = Vector2(154, 0)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="TanksButton" type="Button" parent="OuterMargin/Layout/CategoryTabs" unique_id=604573729]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(154, 62)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0.12, 0.13, 0.14, 1)
+theme_override_colors/font_hover_color = Color(0.12, 0.13, 0.14, 1)
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_tab")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_tab_pressed")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tab_hover")
+toggle_mode = true
+button_pressed = true
+button_group = SubResource("ButtonGroup_categories")
+text = "TANKS"
+
+[node name="EnemiesButton" type="Button" parent="OuterMargin/Layout/CategoryTabs" unique_id=1912672162]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(154, 62)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.12, 0.13, 0.14, 1)
+theme_override_colors/font_pressed_color = Color(0.12, 0.13, 0.14, 1)
+theme_override_colors/font_hover_color = Color(0.12, 0.13, 0.14, 1)
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_tab")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_tab_pressed")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tab_hover")
+toggle_mode = true
+button_group = SubResource("ButtonGroup_categories")
+text = "ENEMIES"
+
+[node name="UpgradesButton" type="Button" parent="OuterMargin/Layout/CategoryTabs" unique_id=415679088]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(154, 62)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.12, 0.13, 0.14, 1)
+theme_override_colors/font_pressed_color = Color(0.12, 0.13, 0.14, 1)
+theme_override_colors/font_hover_color = Color(0.12, 0.13, 0.14, 1)
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_tab")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_tab_pressed")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tab_hover")
+toggle_mode = true
+button_group = SubResource("ButtonGroup_categories")
+text = "UPGRADES"
+
+[node name="GalleryBoard" type="PanelContainer" parent="OuterMargin/Layout" unique_id=1161955235]
+custom_minimum_size = Vector2(660, 480)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_board")
+
+[node name="CardGridCenter" type="CenterContainer" parent="OuterMargin/Layout/GalleryBoard" unique_id=1178601324]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="GalleryGrid" type="GridContainer" parent="OuterMargin/Layout/GalleryBoard/CardGridCenter" unique_id=1942332870]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(590, 450)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/h_separation = 20
+theme_override_constants/v_separation = 16
+columns = 3
+
+[node name="GalleryCard1" parent="OuterMargin/Layout/GalleryBoard/CardGridCenter/GalleryGrid" unique_id=130318809 instance=ExtResource("2_card")]
+layout_mode = 2
+
+[node name="GalleryCard2" parent="OuterMargin/Layout/GalleryBoard/CardGridCenter/GalleryGrid" unique_id=1588025471 instance=ExtResource("2_card")]
+layout_mode = 2
+
+[node name="GalleryCard3" parent="OuterMargin/Layout/GalleryBoard/CardGridCenter/GalleryGrid" unique_id=766740260 instance=ExtResource("2_card")]
+layout_mode = 2
+
+[node name="GalleryCard4" parent="OuterMargin/Layout/GalleryBoard/CardGridCenter/GalleryGrid" unique_id=2054117051 instance=ExtResource("2_card")]
+layout_mode = 2
+
+[node name="GalleryCard5" parent="OuterMargin/Layout/GalleryBoard/CardGridCenter/GalleryGrid" unique_id=1780587800 instance=ExtResource("2_card")]
+layout_mode = 2
+
+[node name="GalleryCard6" parent="OuterMargin/Layout/GalleryBoard/CardGridCenter/GalleryGrid" unique_id=260294905 instance=ExtResource("2_card")]
+layout_mode = 2
+
+[connection signal="pressed" from="OuterMargin/Layout/CategoryTabs/TanksButton" to="." method="_on_tanks_button_pressed"]
+[connection signal="pressed" from="OuterMargin/Layout/CategoryTabs/EnemiesButton" to="." method="_on_enemies_button_pressed"]
+[connection signal="pressed" from="OuterMargin/Layout/CategoryTabs/UpgradesButton" to="." method="_on_upgrades_button_pressed"]

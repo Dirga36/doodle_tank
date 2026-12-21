@@ -27,7 +27,7 @@ func _on_armory_button_pressed() -> void:
 
 
 func _on_gallery_button_pressed() -> void:
-	_open_sub_menu(armory_packed_scene)
+	_open_sub_menu(gallery_packed_scene)
 
 
 func _open_sub_menu(menu: PackedScene) -> Node:

@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://dvmylku8hq5ve"]
+
+[ext_resource type="Texture2D" uid="uid://cou1mdggsr2fp" path="res://scenes/menus/tank_select_menu/ComingSoonTank.png" id="1_placeholder"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_card"]
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.26, 0.27, 0.28, 1)
+
+[node name="GalleryCard" type="PanelContainer" unique_id=641195688]
+custom_minimum_size = Vector2(176, 214)
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 180.0
+offset_bottom = 223.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_card")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1671991162]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 8
+
+[node name="CardContent" type="VBoxContainer" parent="MarginContainer" unique_id=257822692]
+layout_mode = 2
+theme_override_constants/separation = 7
+
+[node name="CardImage" type="TextureRect" parent="MarginContainer/CardContent" unique_id=1029645067]
+modulate = Color(0.38, 0.4, 0.42, 1)
+custom_minimum_size = Vector2(144, 158)
+layout_mode = 2
+size_flags_vertical = 3
+texture = ExtResource("1_placeholder")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Rule" type="HSeparator" parent="MarginContainer/CardContent" unique_id=1861773853]
+layout_mode = 2
+
+[node name="CardName" type="Label" parent="MarginContainer/CardContent" unique_id=80541455]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.22, 0.23, 0.24, 1)
+theme_override_font_sizes/font_size = 14
+text = "TANK 01"
+horizontal_alignment = 1
