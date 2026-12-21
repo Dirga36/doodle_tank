@@ -6,7 +6,7 @@ signal player_health_is_zero
 const NORMAL_COLOR: Color = Color("1cc93d") # Green
 const LOW_COLOR: Color = Color("dc000b") # Red
 
-@export var low_health_threshold: float = 1.0
+@export_range(0.0, 100.0, 1.0, "suffix:%") var low_health_threshold: float = 15.0
 @export var invulnerability_duration: float = 1.0
 
 var stats: BaseStats = preload("res://resources/base_stats.tres")
@@ -26,7 +26,7 @@ func _ready() -> void:
 	current_health = max_health
 	if player_health_bar:
 		player_health_bar.max_value = max_health
-		player_health_bar.value = current_health
+		_update_player_health_bar()
 
 
 ## Applies incoming damage, ignoring it while invulnerable.
@@ -49,20 +49,24 @@ func take_damage(amount: float) -> void:
 
 
 func _start_invulnerability() -> void:
-	# Wait for the specified duration before making the player vulnerable again.
+	is_invulnerable = true
 	await get_tree().create_timer(invulnerability_duration).timeout
+	is_invulnerable = false
 
 
 func _update_player_health_bar() -> void:
-	if player_health_bar:
-		player_health_bar.value = current_health
+	if player_health_bar == null:
+		return
+
+	player_health_bar.value = current_health
 
 	# Get the StyleBoxFlat from the fill style override.
 	var style_box: StyleBoxFlat = player_health_bar.get_theme_stylebox("fill") as StyleBoxFlat
 	if style_box == null:
 		return
 
-	if current_health <= low_health_threshold:
+	var health_percent: float = (current_health / max_health) * 100.0 if max_health > 0.0 else 0.0
+	if health_percent <= low_health_threshold:
 		style_box.bg_color = LOW_COLOR
 	else:
 		style_box.bg_color = NORMAL_COLOR

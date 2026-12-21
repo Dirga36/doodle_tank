@@ -1,7 +1,9 @@
-[gd_resource type="Resource" script_class="BaseStats" format=3 uid="uid://dwptdnrpnjoi7"]
+[gd_resource type="Resource" script_class="BaseStats" format=3 uid="uid://dax8a36xpebje"]
 
 [ext_resource type="Script" uid="uid://cta33kxlfcayx" path="res://resources/base_stats.gd" id="1_s3ewm"]
 
 [resource]
 script = ExtResource("1_s3ewm")
+damage = 200.0
+damage_level = 1
 metadata/_custom_type_script = "uid://cta33kxlfcayx"

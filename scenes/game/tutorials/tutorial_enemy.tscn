@@ -14,9 +14,9 @@ update_content = true
 title = "Tutorial: Enemy"
 text = "Beware of enemies, they're hostile!
 
-Drone (red): low health, chase you and explode
-Armored Car (blue): high health, block your way
-Tank (green):  medium health, shoots you from afar"
+Drone: low health, chase you and explode
+Armored Car: high health, block your way
+Tank:  medium health, shoots you from afar"
 
 [node name="TitleLabel" parent="ContentContainer/BoxContainer/TitleMargin/BoxContainer" parent_id_path=PackedInt32Array(1788474031) index="0" unique_id=1049966061]
 theme_override_font_sizes/font_size = 20
@@ -25,6 +25,6 @@ text = "Tutorial: Enemy"
 [node name="DescriptionLabel" parent="ContentContainer/BoxContainer/BodyMargin/BoxContainer" parent_id_path=PackedInt32Array(1957884530) index="0" unique_id=617407155]
 text = "Beware of enemies, they're hostile!
 
-Drone (red): low health, chase you and explode
-Armored Car (blue): high health, block your way
-Tank (green):  medium health, shoots you from afar"
+Drone: low health, chase you and explode
+Armored Car: high health, block your way
+Tank:  medium health, shoots you from afar"
