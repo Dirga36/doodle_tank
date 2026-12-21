@@ -1,13 +1,15 @@
 extends Area2D
 ## Player turret that aims at the mouse and fires bullets.
 
-const Bullet: PackedScene = preload("uid://b4nipybh6moco")
+const BulletScene: PackedScene = preload("uid://b4nipybh6moco")
 
 @export var fire_cooldown: float = 0.5
 @export var rotation_speed: float = 5.0 # Lower values = slower rotation.
 
+var stats: BaseStats = preload("res://resources/base_stats.tres")
 var _cooldown_timer: float = 0.0
 
+@onready var tank: TankBase = get_parent() as TankBase
 @onready var marker_2d: Marker2D = $Marker2D
 @onready var firing_effect: GPUParticles2D = %FiringEffect
 @onready var firing_sound: AudioStreamPlayer2D = %FiringSound
@@ -42,9 +44,10 @@ func _can_fire() -> bool:
 
 func _shoot() -> void:
 	animation_player.play("recoil")
-	var bullet: Area2D = Bullet.instantiate() as Area2D
+	var bullet: PlayerBullet = BulletScene.instantiate() as PlayerBullet
 	if bullet == null:
 		return
+	bullet.damage = stats.damage * tank.modifiers.damage_multiplier
 	bullet.global_transform = marker_2d.global_transform
 	var spawn_parent: Node = get_tree().current_scene
 	spawn_parent.add_child(bullet)

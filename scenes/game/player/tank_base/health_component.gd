@@ -11,17 +11,18 @@ const LOW_COLOR: Color = Color("dc000b") # Red
 
 var stats: BaseStats = preload("res://resources/base_stats.tres")
 
-var max_health: float = stats.max_health
-var current_health: float = stats.max_health
+var max_health: float
+var current_health: float
 var is_invulnerable: bool = false
-var defense: float = 0.25 # 25% damage reduction
 
+@onready var tank: TankBase = get_parent() as TankBase
 @onready var player_health_bar: ProgressBar = %PlayerHealthBar
 @onready var phantom_camera_noise_emitter_2d: PhantomCameraNoiseEmitter2D = %PhantomCameraNoiseEmitter2D
 @onready var hit_sound: AudioStreamPlayer2D = %HitSound
 
 
 func _ready() -> void:
+	max_health = stats.max_health * tank.modifiers.max_health_multiplier
 	current_health = max_health
 	if player_health_bar:
 		player_health_bar.max_value = max_health
@@ -34,7 +35,7 @@ func take_damage(amount: float) -> void:
 	if is_invulnerable:
 		return
 
-	var final_damage: float = max(0.0, amount * (1.0 - defense))
+	var final_damage: float = max(0.0, amount * (1.0 - tank.modifiers.defense_multiplier))
 	current_health -= final_damage
 	phantom_camera_noise_emitter_2d.emit()
 	current_health = clamp(current_health, 0, max_health)

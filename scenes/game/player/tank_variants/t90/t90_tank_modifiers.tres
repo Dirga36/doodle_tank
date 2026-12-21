@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="TankModifiers" format=3 uid="uid://vwo1pjt2t4jr"]
+
+[ext_resource type="Script" uid="uid://cxf1ieuh7xiev" path="res://resources/tank_modifiers.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+speed_multiplier = 1.25
+defense_multiplier = 0.25
+damage_multiplier = 1.15

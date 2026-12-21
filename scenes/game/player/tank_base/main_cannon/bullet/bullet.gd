@@ -1,12 +1,11 @@
+class_name PlayerBullet
 extends Area2D
 ## Player projectile that damages enemies and leaves a fading trail.
 
 @export var max_points: int = 10
 @export var speed: float = 500.0
 
-var stats: BaseStats = preload("res://resources/base_stats.tres")
-
-@onready var damage: float = stats.damage
+var damage: float
 @onready var trail: Line2D = $Line2D
 @onready var sprite_2d: Sprite2D = $Sprite2D
 @onready var impact_effect: GPUParticles2D = $Marker2D/BulletImpact

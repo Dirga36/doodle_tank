@@ -2,16 +2,20 @@ extends Node
 ## Drives the player's tank movement (turn + drive) and its engine sound.
 
 # TODO: Prefer having [Player] pass itself in rather than reaching up the tree.
-@export var player: CharacterBody2D
+@export var player: TankBase
 
 @export var rotation_speed: int = 3
 
 var stats: BaseStats = preload("res://resources/base_stats.tres")
 
-var speed: float = stats.speed
+var speed: float
 var rotation_direction: float = 0.0
 
 @onready var moving_sound: AudioStreamPlayer2D = %MovingSound
+
+
+func _ready() -> void:
+	speed = stats.speed * player.modifiers.speed_multiplier
 
 
 func _physics_process(delta: float) -> void:

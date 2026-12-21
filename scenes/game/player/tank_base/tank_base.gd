@@ -4,11 +4,14 @@ extends CharacterBody2D
 
 signal player_died
 
+@export var modifiers: TankModifiers
+
 @onready var health_component: Node = $HealthComponent
 @onready var movement_component: Node = $MovementComponent
 
 
 func _ready() -> void:
+	assert(modifiers != null, "Tank scene must assign TankModifiers.")
 	Global.player = self
 
 
