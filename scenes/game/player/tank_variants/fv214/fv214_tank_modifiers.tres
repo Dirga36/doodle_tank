@@ -4,4 +4,5 @@
 
 [resource]
 script = ExtResource("1")
+speed_multiplier = 0.9
 defense_multiplier = 0.30000000000000004

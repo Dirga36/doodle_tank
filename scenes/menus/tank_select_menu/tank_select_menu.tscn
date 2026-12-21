@@ -36,7 +36,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 direction = 1
-seperation = 500
+seperation = 450
 base_x_position = 1
 base_y_position = 2
 
@@ -50,8 +50,8 @@ icon = ExtResource("3_hddlb")
 text = "T90"
 
 [node name="Description" parent="CarouselContainer/T90" index="3" unique_id=1524323642]
-text = "25% Speed
-15% Damage"
+text = "Fast and deadly,
+but weak"
 
 [node name="FV214" parent="CarouselContainer" unique_id=1341343038 instance=ExtResource("4_hddlb")]
 self_modulate = Color(1, 1, 1, 0.6666667)
@@ -65,7 +65,8 @@ icon = ExtResource("2_iwjc3")
 text = "FV214"
 
 [node name="Description" parent="CarouselContainer/FV214" index="3" unique_id=1524323642]
-text = "30% Defense"
+text = "Sturdy
+and reliable"
 
 [node name="ComingSoonTank" parent="CarouselContainer" unique_id=1869734785 instance=ExtResource("4_hddlb")]
 self_modulate = Color(1, 1, 1, 0.33333334)
