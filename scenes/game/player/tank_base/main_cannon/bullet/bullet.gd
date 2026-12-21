@@ -4,7 +4,7 @@ extends Area2D
 @export var max_points: int = 10
 @export var speed: float = 500.0
 
-var stats: PlayerStats = preload("res://resources/player_stats.tres")
+var stats: BaseStats = preload("res://resources/base_stats.tres")
 
 @onready var damage: float = stats.damage
 @onready var trail: Line2D = $Line2D

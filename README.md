@@ -74,8 +74,8 @@ There is currently no automated test suite. Verify changes in the Godot editor a
 ├── scripts/
 │   └── game_state.gd     # Persistent save-state API
 ├── resources/
-│   ├── player_stats.gd   # Player upgrade resource definition
-│   └── player_stats.tres # Runtime and persisted player stats
+│   ├── base_stats.gd   # Player upgrade resource definition
+│   └── base_stats.tres # Runtime and persisted player stats
 ├── addons/               # Third-party Maaack and editor plugins
 ├── docs/                 # Documentation assets
 ├── project.godot         # Engine, input, rendering, and scene configuration

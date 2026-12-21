@@ -9,7 +9,7 @@ const LOW_COLOR: Color = Color("dc000b") # Red
 @export var low_health_threshold: float = 1.0
 @export var invulnerability_duration: float = 1.0
 
-var stats: PlayerStats = preload("res://resources/player_stats.tres")
+var stats: BaseStats = preload("res://resources/base_stats.tres")
 
 var max_health: float = stats.max_health
 var current_health: float = stats.max_health

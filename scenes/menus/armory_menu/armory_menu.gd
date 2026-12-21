@@ -5,8 +5,8 @@ const BASE_COST: int = 1000
 const COST_PER_LEVEL: int = 500
 const MAX_LEVEL: int = 3
 
-# Drag your player_stats.tres file into this exported variable in the Inspector
-@export var stats: PlayerStats
+# Drag your base_stats.tres file into this exported variable in the Inspector
+@export var stats: BaseStats
 
 var game_state := GameState.get_or_create_state()
 
@@ -54,7 +54,7 @@ func update_ui() -> void:
 
 
 func save_stats() -> void:
-	ResourceSaver.save(stats, "res://resources/player_stats.tres")
+	ResourceSaver.save(stats, "res://resources/base_stats.tres")
 	update_ui()
 
 

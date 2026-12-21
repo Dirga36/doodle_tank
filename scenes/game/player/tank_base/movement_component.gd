@@ -6,7 +6,7 @@ extends Node
 
 @export var rotation_speed: int = 3
 
-var stats: PlayerStats = preload("res://resources/player_stats.tres")
+var stats: BaseStats = preload("res://resources/base_stats.tres")
 
 var speed: float = stats.speed
 var rotation_direction: float = 0.0

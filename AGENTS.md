@@ -14,7 +14,7 @@ Read this file before changing Doodle Tank.
   - Within the same scene or owner, use `%UniqueName` when the node has `unique_name_in_owner`.
   - Across an instanced-scene boundary, `%` does not resolve. Use an `@export var target: TargetType` with a `NodePath`, or a stable scene export pattern.
 - **Persistence:** mutate persistent values through `GameState`, then call `GlobalState.save()`. Extend `GameState.reset()` for every new saved field.
-- **Player tuning:** read tunable values from `res://resources/player_stats.tres` through `preload("res://resources/player_stats.tres")` unless the scene deliberately exports a `PlayerStats` resource.
+- **Player tuning:** read tunable values from `res://resources/base_stats.tres` through `preload("res://resources/base_stats.tres")` unless the scene deliberately exports a `BaseStats` resource.
 
 ## Tech Stack and Tooling
 
@@ -40,7 +40,7 @@ Read this file before changing Doodle Tank.
 | `res://scenes/menus/` | Main menu, options, tank selection, and Armory | Safe; extend addon base scenes rather than editing addons |
 | `res://scenes/windows/` | Pause, win, lose, and menu windows | Safe |
 | `res://scripts/game_state.gd` | `GameState` static save API | High caution; saved schema and migration behavior |
-| `res://resources/player_stats.gd` / `.tres` | Exported player stats and upgrade levels | Runtime reads and Armory writes |
+| `res://resources/base_stats.gd` / `.tres` | Exported player stats and upgrade levels | Runtime reads and Armory writes |
 | `res://addons/` | Third-party plugins | Read-only |
 
 ## Gameplay and Persistence Invariants
@@ -52,7 +52,7 @@ Read this file before changing Doodle Tank.
 - Base enemy rewards are tank 15, drone 10, and armored car 10 before the multiplier.
 - Armory costs are `1000 + current_level * 500`, maximum level 3. Health adds 500, speed adds 20, and damage adds 100 per purchase.
 - Save mutations must use `GameState` and `GlobalState.save()`.
-- Upgrades change `res://resources/player_stats.tres`, and gameplay components read values at `_ready`; expect upgrades to apply on the next gameplay scene load.
+- Upgrades change `res://resources/base_stats.tres`, and gameplay components read values at `_ready`; expect upgrades to apply on the next gameplay scene load.
 
 ## Node and Scene Conventions
 
@@ -68,7 +68,7 @@ Read this file before changing Doodle Tank.
 
 - `game.tscn` can report an inherited-node recovery warning. Open and re-save `res://scenes/game/game.tscn` to clear it.
 - HUD scripts cannot use `%GameTimer` across the instanced HUD boundary. Use an exported `NodePath` or `GameTimer` export assigned in `game.tscn`.
-- `player_stats.tres` is both gameplay input and runtime Armory output; it is not immutable.
+- `base_stats.tres` is both gameplay input and runtime Armory output; it is not immutable.
 - `GameState.reset()` mutates existing fields directly. Add every resettable field to it and reset saved player stats as required.
 - `@tool` scripts such as credits and window scripts run in the editor. Guard editor-only behavior with `Engine.is_editor_hint()`.
 - The existing project has temporary `.tmp` scene backups; do not treat them as source scenes.

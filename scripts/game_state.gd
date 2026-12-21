@@ -3,7 +3,7 @@ extends Resource
 
 const STATE_NAME : String = "GameState"
 const FILE_PATH = "res://scripts/game_state.gd"
-const PLAYER_STATS_RESOURCE_PATH = "res://resources/player_stats.tres"
+const PLAYER_STATS_RESOURCE_PATH = "res://resources/base_stats.tres"
 
 static var selected_tank_scene: PackedScene = preload(
 	"res://scenes/game/player/tank_variants/fv214/fv214.tscn"
@@ -27,16 +27,16 @@ static func reset() -> void:
 	game_state.play_time = 0
 	game_state.total_time = 0
 	game_state.total_bolts = 0
-	reset_player_stats()
+	reset_base_stats()
 	GlobalState.save()
 
-static func reset_player_stats() -> void:
-	var player_stats = ResourceLoader.load(PLAYER_STATS_RESOURCE_PATH)
-	player_stats.max_health = 3.0
-	player_stats.speed = 100.0
-	player_stats.damage = 1.0
-	player_stats.max_health_level = 0
-	player_stats.speed_level = 0
-	player_stats.damage_level = 0
-	ResourceSaver.save(player_stats, PLAYER_STATS_RESOURCE_PATH)
+static func reset_base_stats() -> void:
+	var base_stats = ResourceLoader.load(PLAYER_STATS_RESOURCE_PATH)
+	base_stats.max_health = 3.0
+	base_stats.speed = 100.0
+	base_stats.damage = 1.0
+	base_stats.max_health_level = 0
+	base_stats.speed_level = 0
+	base_stats.damage_level = 0
+	ResourceSaver.save(base_stats, PLAYER_STATS_RESOURCE_PATH)
 	

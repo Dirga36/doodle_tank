@@ -22,6 +22,13 @@ texture = ExtResource("3_ia87j")
 [node name="Marker2D" parent="MainCannon" parent_id_path=PackedInt32Array(882763557) index="2" unique_id=1669542452]
 position = Vector2(19, 0)
 
+[node name="MovementComponent" parent="." index="3" unique_id=265634521]
+rotation_speed = null
+
+[node name="HealthComponent" parent="." index="4" unique_id=933980256]
+low_health_threshold = null
+invulnerability_duration = null
+
 [node name="CameraComponent" parent="." index="5" unique_id=460608095]
 max_zoom = 5.5
 
