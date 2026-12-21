@@ -36,25 +36,11 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 direction = 1
-seperation = 1000
+seperation = 500
 base_x_position = 1
-base_y_position = 1
-
-[node name="FV214" parent="CarouselContainer" unique_id=1341343038 instance=ExtResource("4_hddlb")]
-layout_mode = 2
-
-[node name="SelectButton" parent="CarouselContainer/FV214" index="0" unique_id=1502725004]
-icon = ExtResource("2_iwjc3")
-
-[node name="Name" parent="CarouselContainer/FV214" index="1" unique_id=170121650]
-text = "FV214"
-
-[node name="Description" parent="CarouselContainer/FV214" index="3" unique_id=1524323642]
-text = "25% Defense"
+base_y_position = 2
 
 [node name="T90" parent="CarouselContainer" unique_id=2073848065 instance=ExtResource("4_hddlb")]
-self_modulate = Color(1, 1, 1, 0.6666667)
-z_index = -1
 layout_mode = 2
 
 [node name="SelectButton" parent="CarouselContainer/T90" index="0" unique_id=1502725004]
@@ -64,7 +50,22 @@ icon = ExtResource("3_hddlb")
 text = "T90"
 
 [node name="Description" parent="CarouselContainer/T90" index="3" unique_id=1524323642]
-text = "25% Speed"
+text = "25% Speed
+15% Damage"
+
+[node name="FV214" parent="CarouselContainer" unique_id=1341343038 instance=ExtResource("4_hddlb")]
+self_modulate = Color(1, 1, 1, 0.6666667)
+z_index = -1
+layout_mode = 2
+
+[node name="SelectButton" parent="CarouselContainer/FV214" index="0" unique_id=1502725004]
+icon = ExtResource("2_iwjc3")
+
+[node name="Name" parent="CarouselContainer/FV214" index="1" unique_id=170121650]
+text = "FV214"
+
+[node name="Description" parent="CarouselContainer/FV214" index="3" unique_id=1524323642]
+text = "30% Defense"
 
 [node name="ComingSoonTank" parent="CarouselContainer" unique_id=1869734785 instance=ExtResource("4_hddlb")]
 self_modulate = Color(1, 1, 1, 0.33333334)
@@ -77,9 +78,9 @@ icon = ExtResource("6_ebe7t")
 [node name="Name" parent="CarouselContainer/ComingSoonTank" index="1" unique_id=170121650]
 text = "Coming Soon!"
 
-[connection signal="pressed" from="CarouselContainer/FV214/SelectButton" to="." method="_on_fv214_selected"]
 [connection signal="pressed" from="CarouselContainer/T90/SelectButton" to="." method="_on_t90_selected"]
+[connection signal="pressed" from="CarouselContainer/FV214/SelectButton" to="." method="_on_fv214_selected"]
 
-[editable path="CarouselContainer/FV214"]
 [editable path="CarouselContainer/T90"]
+[editable path="CarouselContainer/FV214"]
 [editable path="CarouselContainer/ComingSoonTank"]
