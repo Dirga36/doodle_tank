@@ -1,0 +1,179 @@
+[gd_scene format=3 uid="uid://b81hwocynir3b"]
+
+[ext_resource type="Script" uid="uid://ddqxxj0k5755c" path="res://scenes/menus/gallery_menu/gallery_content_details_window.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://cou1mdggsr2fp" path="res://scenes/menus/tank_select_menu/ComingSoonTank.png" id="2_j5gmj"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_window"]
+bg_color = Color(0.25, 0.26, 0.27, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_white_frame"]
+content_margin_left = 10.0
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_text"]
+
+[node name="GalleryContentDetailsWindow" type="Control" unique_id=540521083]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+details_text = "Type: Tank
+Class: Player
+Status: Available"
+description_text = "This is a gallery entry. Replace this text with a description of the selected tank, enemy, or upgrade."
+
+[node name="Backdrop" type="ColorRect" parent="." unique_id=1003855653]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.78)
+
+[node name="DialogCenter" type="CenterContainer" parent="." unique_id=172628603]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="DialogPanel" type="PanelContainer" parent="DialogCenter" unique_id=1779100700]
+custom_minimum_size = Vector2(840, 600)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_window")
+
+[node name="DialogMargin" type="MarginContainer" parent="DialogCenter/DialogPanel" unique_id=740894345]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+
+[node name="ContentLayout" type="VBoxContainer" parent="DialogCenter/DialogPanel/DialogMargin" unique_id=2086043743]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="TopRow" type="HBoxContainer" parent="DialogCenter/DialogPanel/DialogMargin/ContentLayout" unique_id=818167568]
+custom_minimum_size = Vector2(0, 310)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 10
+
+[node name="PreviewFrame" type="PanelContainer" parent="DialogCenter/DialogPanel/DialogMargin/ContentLayout/TopRow" unique_id=1777579765]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+size_flags_stretch_ratio = 2.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_white_frame")
+
+[node name="PreviewImage" type="TextureRect" parent="DialogCenter/DialogPanel/DialogMargin/ContentLayout/TopRow/PreviewFrame" unique_id=1157713999]
+unique_name_in_owner = true
+layout_mode = 2
+texture = ExtResource("2_j5gmj")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="DetailsFrame" type="PanelContainer" parent="DialogCenter/DialogPanel/DialogMargin/ContentLayout/TopRow" unique_id=2032810151]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_white_frame")
+
+[node name="DetailsMargin" type="MarginContainer" parent="DialogCenter/DialogPanel/DialogMargin/ContentLayout/TopRow/DetailsFrame" unique_id=501638057]
+layout_mode = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 8
+
+[node name="DetailsText" type="TextEdit" parent="DialogCenter/DialogPanel/DialogMargin/ContentLayout/TopRow/DetailsFrame/DetailsMargin" unique_id=95179729]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+focus_mode = 0
+theme_override_colors/font_color = Color(0.12, 0.13, 0.14, 1)
+theme_override_colors/font_readonly_color = Color(0.12, 0.13, 0.14, 1)
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxEmpty_text")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_text")
+editable = false
+context_menu_enabled = false
+wrap_mode = 1
+
+[node name="NameFrame" type="PanelContainer" parent="DialogCenter/DialogPanel/DialogMargin/ContentLayout" unique_id=1068953445]
+custom_minimum_size = Vector2(370, 42)
+layout_mode = 2
+size_flags_horizontal = 0
+offset_transform_enabled = true
+theme_override_styles/panel = SubResource("StyleBoxFlat_white_frame")
+
+[node name="ContentName" type="Label" parent="DialogCenter/DialogPanel/DialogMargin/ContentLayout/NameFrame" unique_id=142794367]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.12, 0.13, 0.14, 1)
+theme_override_font_sizes/font_size = 18
+text = "TANK 01"
+vertical_alignment = 1
+
+[node name="DescriptionFrame" type="PanelContainer" parent="DialogCenter/DialogPanel/DialogMargin/ContentLayout" unique_id=902767910]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_white_frame")
+
+[node name="DescriptionMargin" type="MarginContainer" parent="DialogCenter/DialogPanel/DialogMargin/ContentLayout/DescriptionFrame" unique_id=1971255732]
+layout_mode = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 8
+
+[node name="DescriptionText" type="TextEdit" parent="DialogCenter/DialogPanel/DialogMargin/ContentLayout/DescriptionFrame/DescriptionMargin" unique_id=716563761]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+focus_mode = 0
+theme_override_colors/font_color = Color(0.12, 0.13, 0.14, 1)
+theme_override_colors/font_readonly_color = Color(0.12, 0.13, 0.14, 1)
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxEmpty_text")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_text")
+editable = false
+context_menu_enabled = false
+wrap_mode = 1
+
+[node name="CloseButton" type="Button" parent="." unique_id=1998166465]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 420.0
+offset_top = -310.0
+offset_right = 456.0
+offset_bottom = -270.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.45, 0.46, 0.47, 1)
+theme_override_font_sizes/font_size = 30
+text = "X"
+flat = true
+
+[connection signal="pressed" from="CloseButton" to="." method="_on_close_button_pressed"]
