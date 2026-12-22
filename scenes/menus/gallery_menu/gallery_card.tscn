@@ -2,6 +2,13 @@
 
 [ext_resource type="Texture2D" uid="uid://cou1mdggsr2fp" path="res://scenes/menus/tank_select_menu/ComingSoonTank.png" id="1_placeholder"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2aawa"]
+bg_color = Color(0.27450982, 0.28235295, 0.28627452, 1)
+
+[sub_resource type="Theme" id="Theme_npx5i"]
+
+[sub_resource type="Theme" id="Theme_nykvh"]
+
 [sub_resource type="StyleBoxLine" id="StyleBoxLine_vo6ss"]
 color = Color(1, 1, 1, 1)
 
@@ -12,9 +19,11 @@ offset_left = 4.0
 offset_top = 4.0
 offset_right = 172.0
 offset_bottom = 215.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_2aawa")
 
 [node name="MarginContainer" type="MarginContainer" parent="." unique_id=1671991162]
 layout_mode = 2
+theme = SubResource("Theme_npx5i")
 theme_override_constants/margin_left = 10
 theme_override_constants/margin_top = 10
 theme_override_constants/margin_right = 10
@@ -22,6 +31,7 @@ theme_override_constants/margin_bottom = 8
 
 [node name="CardContent" type="VBoxContainer" parent="MarginContainer" unique_id=257822692]
 layout_mode = 2
+theme = SubResource("Theme_nykvh")
 theme_override_constants/separation = 7
 
 [node name="CardImage" type="TextureRect" parent="MarginContainer/CardContent" unique_id=1029645067]

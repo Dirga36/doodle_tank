@@ -2,24 +2,25 @@
 
 [ext_resource type="Script" uid="uid://ddqxxj0k5755c" path="res://scenes/menus/gallery_menu/gallery_content_details_window.gd" id="1_script"]
 [ext_resource type="Texture2D" uid="uid://cou1mdggsr2fp" path="res://scenes/menus/tank_select_menu/ComingSoonTank.png" id="2_j5gmj"]
+[ext_resource type="Theme" uid="uid://dwv2f8ajpbwsv" path="res://resources/themes/steal_this_theme.tres" id="2_ju85y"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_window"]
 bg_color = Color(0.25, 0.26, 0.27, 1)
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_white_frame"]
-content_margin_left = 10.0
-bg_color = Color(1, 1, 1, 1)
-border_width_left = 4
-border_width_top = 4
-border_width_right = 4
-border_width_bottom = 4
-border_color = Color(0, 0, 0, 1)
-corner_radius_top_left = 4
-corner_radius_top_right = 4
-corner_radius_bottom_right = 4
-corner_radius_bottom_left = 4
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0wmyh"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_38nqu"]
+bg_color = Color(0, 0, 0, 1)
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_text"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ebque"]
+content_margin_left = 10.0
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wj6c0"]
+bg_color = Color(0, 0, 0, 1)
 
 [node name="GalleryContentDetailsWindow" type="Control" unique_id=540521083]
 layout_mode = 3
@@ -79,7 +80,8 @@ layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 size_flags_stretch_ratio = 2.0
-theme_override_styles/panel = SubResource("StyleBoxFlat_white_frame")
+theme = ExtResource("2_ju85y")
+theme_override_styles/panel = SubResource("StyleBoxFlat_0wmyh")
 
 [node name="PreviewImage" type="TextureRect" parent="DialogCenter/DialogPanel/DialogMargin/ContentLayout/TopRow/PreviewFrame" unique_id=1157713999]
 unique_name_in_owner = true
@@ -92,7 +94,8 @@ stretch_mode = 5
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
-theme_override_styles/panel = SubResource("StyleBoxFlat_white_frame")
+theme = ExtResource("2_ju85y")
+theme_override_styles/panel = SubResource("StyleBoxFlat_38nqu")
 
 [node name="DetailsMargin" type="MarginContainer" parent="DialogCenter/DialogPanel/DialogMargin/ContentLayout/TopRow/DetailsFrame" unique_id=501638057]
 layout_mode = 2
@@ -107,8 +110,6 @@ layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 focus_mode = 0
-theme_override_colors/font_color = Color(0.12, 0.13, 0.14, 1)
-theme_override_colors/font_readonly_color = Color(0.12, 0.13, 0.14, 1)
 theme_override_font_sizes/font_size = 16
 theme_override_styles/normal = SubResource("StyleBoxEmpty_text")
 theme_override_styles/read_only = SubResource("StyleBoxEmpty_text")
@@ -121,12 +122,12 @@ custom_minimum_size = Vector2(370, 42)
 layout_mode = 2
 size_flags_horizontal = 0
 offset_transform_enabled = true
-theme_override_styles/panel = SubResource("StyleBoxFlat_white_frame")
+theme = ExtResource("2_ju85y")
+theme_override_styles/panel = SubResource("StyleBoxFlat_ebque")
 
 [node name="ContentName" type="Label" parent="DialogCenter/DialogPanel/DialogMargin/ContentLayout/NameFrame" unique_id=142794367]
 unique_name_in_owner = true
 layout_mode = 2
-theme_override_colors/font_color = Color(0.12, 0.13, 0.14, 1)
 theme_override_font_sizes/font_size = 18
 text = "TANK 01"
 vertical_alignment = 1
@@ -134,7 +135,8 @@ vertical_alignment = 1
 [node name="DescriptionFrame" type="PanelContainer" parent="DialogCenter/DialogPanel/DialogMargin/ContentLayout" unique_id=902767910]
 layout_mode = 2
 size_flags_vertical = 3
-theme_override_styles/panel = SubResource("StyleBoxFlat_white_frame")
+theme = ExtResource("2_ju85y")
+theme_override_styles/panel = SubResource("StyleBoxFlat_wj6c0")
 
 [node name="DescriptionMargin" type="MarginContainer" parent="DialogCenter/DialogPanel/DialogMargin/ContentLayout/DescriptionFrame" unique_id=1971255732]
 layout_mode = 2
@@ -149,8 +151,6 @@ layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 focus_mode = 0
-theme_override_colors/font_color = Color(0.12, 0.13, 0.14, 1)
-theme_override_colors/font_readonly_color = Color(0.12, 0.13, 0.14, 1)
 theme_override_font_sizes/font_size = 16
 theme_override_styles/normal = SubResource("StyleBoxEmpty_text")
 theme_override_styles/read_only = SubResource("StyleBoxEmpty_text")

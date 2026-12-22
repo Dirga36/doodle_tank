@@ -3,14 +3,7 @@ extends Control
 const CATEGORY_CARD_NAMES: Dictionary = {
 	"TANKS": ["TANK 01", "TANK 02", "TANK 03", "TANK 04", "TANK 05", "TANK 06"],
 	"ENEMIES": ["ENEMY 01", "ENEMY 02", "ENEMY 03", "ENEMY 04", "ENEMY 05", "ENEMY 06"],
-	"UPGRADES": [
-		"UPGRADE 01",
-		"UPGRADE 02",
-		"UPGRADE 03",
-		"UPGRADE 04",
-		"UPGRADE 05",
-		"UPGRADE 06",
-	],
+	"UPGRADES": ["UPGRADE 01", "UPGRADE 02", "UPGRADE 03", "UPGRADE 04", "UPGRADE 05", "UPGRADE 06"],
 }
 
 const CATEGORY_DETAILS: Dictionary = {
@@ -19,13 +12,13 @@ const CATEGORY_DETAILS: Dictionary = {
 	"UPGRADES": "Category: Upgrade\nType: Equipment\nStatus: Coming Soon",
 }
 
+var card_name_labels: Array[Label] = []
+var current_category: String = "TANKS"
+
 @onready var gallery_grid: GridContainer = %GalleryGrid
 @onready var details_window: GalleryContentDetailsWindow = (
 	get_node("GalleryContentDetailsWindow") as GalleryContentDetailsWindow
 )
-
-var card_name_labels: Array[Label] = []
-var current_category: String = "TANKS"
 
 
 func _ready() -> void:
@@ -66,9 +59,4 @@ func _on_gallery_card_pressed(gallery_card: Node) -> void:
 		% [card_name.text, current_category.to_lower()]
 	)
 	var category_details: String = str(CATEGORY_DETAILS[current_category])
-	details_window.open_content(
-		card_name.text,
-		card_image.texture,
-		category_details,
-		description
-	)
+	details_window.open_content(card_name.text, card_image.texture, category_details, description)
