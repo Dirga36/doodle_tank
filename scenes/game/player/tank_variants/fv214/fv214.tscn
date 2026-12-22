@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://b6y4kvfi2hmrk"]
 
 [ext_resource type="PackedScene" uid="uid://bnb74kakdh20r" path="res://scenes/game/player/tank_base/tank_base.tscn" id="1_b1w6c"]
+[ext_resource type="Resource" uid="uid://c5k6egew4e846" path="res://scenes/game/player/tank_variants/fv214/fv214_tank_modifiers.tres" id="2_asfas"]
 [ext_resource type="Texture2D" uid="uid://us565go3vskx" path="res://scenes/game/player/tank_variants/fv214/fv214_body.png" id="2_fjsg6"]
 [ext_resource type="Texture2D" uid="uid://c0m60p3sgw7cr" path="res://scenes/game/player/tank_variants/fv214/fv214_main_cannon.png" id="3_h417o"]
 
@@ -8,6 +9,7 @@
 size = Vector2(24, 16)
 
 [node name="Fv214" unique_id=1542430198 instance=ExtResource("1_b1w6c")]
+modifiers = ExtResource("2_asfas")
 
 [node name="Body" parent="." index="0" unique_id=1570839702]
 texture = ExtResource("2_fjsg6")
